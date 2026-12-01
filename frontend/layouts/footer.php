@@ -23,7 +23,7 @@ $basePrefix = $isAdminOrCustomer ? '../' : '';
             <h4>Store Tools</h4>
             <ul>
                 <li><a href="<?= $basePrefix ?>customer/compare.php">Compare Devices</a></li>
-                <li><a href="<?= $basePrefix ?>customer/profile.php">Account &amp; Orders</a></li>
+                <li><a href="<?= $basePrefix ?>customer/profile.php"> Orders</a></li>
                 <li><a href="<?= $basePrefix ?>customer/cart.php">Shopping Cart</a></li>
             </ul>
         </div>

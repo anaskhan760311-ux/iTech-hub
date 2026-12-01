@@ -27,6 +27,11 @@ require_once __DIR__ . '/../layouts/header.php';
             <a href="dashboard.php" class="btn btn-ghost btn-sm">&larr; Dashboard</a>
         </div>
 
+        <div class="page-head">
+            <div></div>
+            <a href="../../backend/actions/orders_export_csv.php" class="btn btn-outline btn-sm">Export CSV</a>
+        </div>
+
         <div class="card">
             <div class="table-responsive">
                 <table class="data-table">
